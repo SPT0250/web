@@ -5,56 +5,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>สมัครสมาชิก | ระบบยืม-คืนหนังสือ</title>
-    <link rel="stylesheet" href="register.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
     <div class="login-container">
-
         <div class="login-box">
 
             <h1>สมัครสมาชิก</h1>
             <p>กรอกข้อมูลเพื่อสมัครใช้งานระบบ</p>
 
-            <form>
+            <form id="registerForm">
 
                 <div class="input-group">
                     <label>ชื่อ-นามสกุล</label>
-                    <input type="text" placeholder="กรอกชื่อ-นามสกุล" required>
+                    <input type="text" id="fullname"
+                        placeholder="กรอกชื่อ-นามสกุล" required>
                 </div>
 
                 <div class="input-group">
                     <label>ชื่อผู้ใช้งาน</label>
-                    <input type="text" placeholder="กรอกชื่อผู้ใช้งาน" required>
+                    <input type="text" id="username"
+                        placeholder="กรอกชื่อผู้ใช้งาน" required>
                 </div>
 
                 <div class="input-group">
                     <label>อีเมล</label>
-                    <input type="email" placeholder="กรอกอีเมล" required>
+                    <input type="email" id="email"
+                        placeholder="กรอกอีเมล" required>
                 </div>
 
                 <div class="input-group">
                     <label>รหัสผ่าน</label>
-                    <input type="password" placeholder="กรอกรหัสผ่าน" required>
+                    <input type="password" id="password"
+                        placeholder="กรอกรหัสผ่าน" required>
                 </div>
 
                 <div class="input-group">
                     <label>ยืนยันรหัสผ่าน</label>
-                    <input type="password" placeholder="กรอกรหัสผ่านอีกครั้ง" required>
+                    <input type="password" id="confirmPassword"
+                        placeholder="กรอกรหัสผ่านอีกครั้ง" required>
                 </div>
 
                 <button type="submit">สมัครสมาชิก</button>
+
+                <p id="message"></p>
 
             </form>
 
             <p class="register">
                 มีบัญชีอยู่แล้ว?
-                <a href="login.html">เข้าสู่ระบบ</a>
+                <a href="index.html">เข้าสู่ระบบ</a>
             </p>
 
         </div>
-
     </div>
 
+    <script src="register.js"></script>
 </body>
 </html>

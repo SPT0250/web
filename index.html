@@ -10,25 +10,28 @@
 <body>
 
     <div class="login-container">
-
         <div class="login-box">
 
             <h1>ระบบยืม-คืนหนังสือ</h1>
             <p>กรุณาเข้าสู่ระบบเพื่อใช้งาน</p>
 
-            <form>
+            <form id="loginForm">
 
                 <div class="input-group">
                     <label>ชื่อผู้ใช้งาน</label>
-                    <input type="text" placeholder="กรอกชื่อผู้ใช้งาน" required>
+                    <input type="text" id="username"
+                        placeholder="กรอกชื่อผู้ใช้งาน" required>
                 </div>
 
                 <div class="input-group">
                     <label>รหัสผ่าน</label>
-                    <input type="password" placeholder="กรอกรหัสผ่าน" required>
+                    <input type="password" id="password"
+                        placeholder="กรอกรหัสผ่าน" required>
                 </div>
 
-                <a href="home.html" class="login-btn">เข้าสู่ระบบ</a>
+                <button type="submit">เข้าสู่ระบบ</button>
+
+                <p id="message"></p>
 
             </form>
 
@@ -38,8 +41,8 @@
             </p>
 
         </div>
-
     </div>
 
+    <script src="index.js"></script>
 </body>
 </html>
