@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2f8bf5;
+}
+
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 380px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+        border: 1px solid #4dd5ff;
+    box-shadow:
+        0 0 5px #4ddbff,
+        0 0 15px #4dd5ff,
+        0 0 30px rgba(0, 174, 255, 0.7);
+
+    transition: 0.3s;
+}
+.login-box:hover {
+    box-shadow:
+        0 0 10px #4da3ff,
+        0 0 25px #4da3ff,
+        0 0 45px rgba(77, 163, 255, 0.9);
+}
+.login-box h1 {
+    text-align: center;
+    color: #243b64;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #243b64;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #36568c;
+}
+
+.register {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #243b64;
+    text-decoration: none;
+}
+.login-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #36568c;
+    box-shadow: 0 0 15px #4da3ff;
+}
+/* ปรับกล่องสมัครสมาชิก */
+.login-box {
+    max-width: 100%;
+    margin: 30px 0;
+}
+
+/* ปรับระยะห่างช่องกรอกข้อมูล */
+.input-group {
+    margin-bottom: 16px;
+}
+
+/* ปรับหน้าเว็บสำหรับมือถือ */
+@media (max-width: 450px) {
+    .login-box {
+        width: 90%;
+        padding: 25px;
+    }
+}
