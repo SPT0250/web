@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าหลัก | ระบบยืม-คืนหนังสือ</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <!-- เมนูด้านบน -->
+    <nav class="navbar">
+        <div class="logo">ระบบยืมคืนหนังสือ</div>
+
+        <ul>
+            <li><a href="home.html" class="active">หน้าหลัก</a></li>
+            <li><a href="#books">รายการหนังสือ</a></li>
+            <li><a href="#history">ประวัติการยืม</a></li>
+        </ul>
+
+        <a href="login.html" class="logout-btn">ออกจากระบบ</a>
+    </nav>
+
+    <!-- ส่วนต้อนรับ -->
+    <section class="welcome">
+        <div class="welcome-content">
+            <h1>ยินดีต้อนรับสู่ห้องสมุด SPT</h1>
+            <p>ค้นหาและเลือกหนังสือที่นี่</p>
+            <a href="#books" class="main-btn">เลือกดูหนังสือ</a>
+        </div>
+    </section>
+
+    <!-- รายการหนังสือ -->
+    <section class="books-section" id="books">
+
+        <h2>รายการหนังสือทั้งหมด</h2>
+        <p class="section-description">
+            เลือกหนังสือที่ต้องการยืมจากรายการด้านล่าง
+        </p>
+
+        <!-- ช่องค้นหา -->
+        <div class="search-box">
+            <input type="text" placeholder="ค้นหาชื่อหนังสือ...">
+            <button type="button">ค้นหา</button>
+        </div>
+
+        <!-- หนังสือ -->
+        <div class="book-container">
+
+            <div class="book-card">
+                <img src="images.jfif">
+                <h3>การเขียนโปรแกรมเบื้องต้น</h3>
+                <p>หมวดหมู่: เทคโนโลยี</p>
+                <span class="available">สามารถยืมได้</span>
+                <a href="#" class="borrow-btn">ยืมหนังสือ</a>
+            </div>
+
+            <div class="book-card">
+                <div class="book-cover">BOOK 02</div>
+                <h3>พื้นฐานการออกแบบเว็บไซต์</h3>
+                <p>หมวดหมู่: คอมพิวเตอร์</p>
+                <span class="borrowed">ถูกยืมแล้ว</span>
+                <a href="#" class="disabled-btn">ไม่สามารถยืมได้</a>
+            </div>
+
+            <div class="book-card">
+                <div class="book-cover">BOOK 03</div>
+                <h3>การพัฒนาฐานข้อมูล</h3>
+                <p>หมวดหมู่: เทคโนโลยี</p>
+                <span class="available">สามารถยืมได้</span>
+                <a href="#" class="borrow-btn">ยืมหนังสือ</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ประวัติการยืม -->
+    <section class="history-section" id="history">
+        <h2>ประวัติการยืม-คืนหนังสือ</h2>
+        <p>สามารถตรวจสอบรายการยืมและคืนหนังสือของคุณได้ที่นี่</p>
+    </section>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>ระบบยืม-คืนหนังสือ © 2026</p>
+    </footer>
+
+</body>
+</html>
